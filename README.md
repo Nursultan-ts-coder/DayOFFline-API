@@ -450,3 +450,4 @@ app.add_middleware(TrustedHostMiddleware, allowed_hosts=config.settings.ALLOWED_
 ## License
 
 The code is under MIT License. It's here for educational purposes, created mainly to have a place where up-to-date Python and FastAPI software lives. Do whatever you want with this code.
+# DayOFFline-API
